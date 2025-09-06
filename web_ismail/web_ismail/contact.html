@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>عيادة الابتسامة | تواصل معنا</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg">
+  <header class="site-header">
+    <div class="container flex between align-center">
+      <a class="brand" href="index.html"><span class="logo">🦷</span><span>عيادة الابتسامة</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="فتح وإغلاق القائمة" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="services.html">الخدمات</a>
+        <a href="booking.html">حجز موعد</a>
+        <a href="record.html">تسجيل الحالة</a>
+        <a href="visit.html">موعد الزيارة</a>
+        <a class="active" href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">تواصل مع الطبيب</h1>
+    <form id="contactForm" class="card form">
+      <label for="contactName">اسمك</label>
+      <input type="text" id="contactName" required placeholder="مثال: سارة علي" />
+
+      <label for="email">البريد الإلكتروني</label>
+      <input type="email" id="email" required placeholder="you@example.com" />
+
+      <label for="message">رسالتك</label>
+      <textarea id="message" rows="5" required placeholder="كيف يمكننا مساعدتك؟"></textarea>
+
+      <button type="submit" class="btn btn-primary">إرسال</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container copyright">© 2025 جميع الحقوق محفوظة</div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>عيادة الابتسامة | حجز موعد</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg">
+  <header class="site-header">
+    <div class="container flex between align-center">
+      <a class="brand" href="index.html"><span class="logo">🦷</span><span>عيادة الابتسامة</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="فتح وإغلاق القائمة" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="services.html">الخدمات</a>
+        <a class="active" href="booking.html">حجز موعد</a>
+        <a href="record.html">تسجيل الحالة</a>
+        <a href="visit.html">موعد الزيارة</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">نموذج حجز موعد</h1>
+    <form id="bookingForm" class="card form">
+      <label for="name">الاسم الكامل</label>
+      <input type="text" id="name" required placeholder="مثال: أحمد محمود" />
+
+      <label for="service">الخدمة المطلوبة</label>
+      <select id="service" required>
+        <option value="">اختر خدمة</option>
+        <option>تنظيف الأسنان</option>
+        <option>تقويم الأسنان</option>
+        <option>حشو الأسنان</option>
+        <option>علاج جذور</option>
+        <option>تبييض محترف</option>
+      </select>
+
+      <label for="date">تاريخ الموعد</label>
+      <input type="date" id="date" required />
+
+      <button type="submit" class="btn btn-primary">احجز الآن</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container copyright">© 2025 جميع الحقوق محفوظة</div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
